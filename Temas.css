@@ -1,0 +1,67 @@
+:root {
+  --naranja: #ffa500;
+  --amarillo-opaco: #e9fcaf;
+  --negro: #000000;
+}
+
+/* Fondo general */
+body {
+  color: var(--blanco);
+  font-family: "Oswald", sans-serif;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0 10%;
+  /* Pattern from https://www.heropatterns.com/ */
+  background-color: #e9fcaf;
+background-color: #c0ce1a;
+background-color: #adcc10;
+background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23b38a02' fill-opacity='0.4'%3E%3Cpath d='M50 50c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10c0 5.523-4.477 10-10 10s-10-4.477-10-10 4.477-10 10-10zM10 10c0-5.523 4.477-10 10-10s10 4.477 10 10-4.477 10-10 10c0 5.523-4.477 10-10 10S0 25.523 0 20s4.477-10 10-10zm10 8c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8zm40 40c4.418 0 8-3.582 8-8s-3.582-8-8-8-8 3.582-8 8 3.582 8 8 8z' /%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+font-size: 16px;
+}
+
+/* Títulos */
+.titulo {
+  text-align: center;
+  border-bottom: 2px solid var(--negro);
+  padding-bottom: 8px;
+  margin-top: 40px;
+  font-size: 2em;
+}
+
+.titulo::first-letter {
+  color: var(--negro);
+}
+
+/* Párrafos */
+.parrafo {
+  text-align: justify;
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+/* Imágenes */
+.imagen {
+  display: block;
+  max-width: 80%;
+  margin: 20px auto;
+  border-radius: 10px;
+}
+
+.enlace {
+  display: block;              /* permite centrarla fácilmente */
+  text-align: center;          /* centra el texto */
+  color: var(--negro);        /* color negro */
+  font-size: 1.3em;            /* tamaño del texto */
+  font-weight: bold;           /* texto más grueso */
+  text-decoration: none;       /* sin subrayado */
+  margin: 20px 0;              /* espacio arriba y abajo */
+}
+
+.centrar{
+  text-align: center;
+}
+
+.imagenn {
+  width: 30%;
+  height: 30%;
+}
